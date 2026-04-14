@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Realtime Whiteboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Realtime Whiteboard</h2>
+
+<canvas id="board"></canvas>
+
+<button onclick="clearBoard()">Clear</button>
+<input type="color" id="colorPicker">
+
+<button onclick="saveBoard()">Save</button>
+
+<script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
